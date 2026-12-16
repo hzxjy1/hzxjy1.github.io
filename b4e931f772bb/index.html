@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="en" theme-mode="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>为 一加 7 Pro 烧录 LineageOS 24 | Beyond Here</title><meta name="keywords" content="OnePlus 7 Pro,LineageOS,Android,Recovery"><meta name="description" content="国行一加 7 Pro 从 ColorOS 12.1 刷到 LineageOS 24 的记录。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="为 一加 7 Pro 烧录 LineageOS 24">
+<meta property="og:url" content="https://hzxjy1.github.io/b4e931f772bb/index.html">
+<meta property="og:site_name" content="Beyond Here">
+<meta property="og:description" content="国行一加 7 Pro 从 ColorOS 12.1 刷到 LineageOS 24 的记录。">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-15T06:03:00.000Z">
+<meta property="article:modified_time" content="2026-12-16T07:59:26.412Z">
+<meta property="article:author" content="Hellagur4225">
+<meta property="article:tag" content="Android">
+<meta property="article:tag" content="LineageOS">
+<meta property="article:tag" content="OnePlus 7 Pro">
+<meta property="article:tag" content="Recovery">
+<meta name="twitter:card" content="summary"><link rel="canonical" href="https://hzxjy1.github.io/b4e931f772bb/"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="preload" as="font" crossorigin="anonymous" href="/font/Bender.ttf"><link rel="preload" as="font" crossorigin="anonymous" href="/font/BenderLight.woff2"><link rel="preload" as="font" crossorigin="anonymous" href="/font/JetBrainsMono-Regular.woff2"><link rel="stylesheet" href="/css/arknights.css"><style>@font-face {
+  font-family: Bender;
+  src: local('Bender'), url("/font/Bender.ttf"), url("/font/Bender.otf");
+}
+@font-face {
+  font-family: BenderLight;
+  src: local('BenderLight'), url("/font/BenderLight.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: local('JetBrains Mono'), url('/font/JetBrainsMono-Regular.woff2') format('woff2');
+}
+</style><meta name="page-config" content="{&quot;code_fold&quot;:null}"><script class="pjax-js">var config = {"root":"/","code_fold":15,"search":{"preload":false,"activeHolder":"键入以继续","blurHolder":"数据检索","noResult":"无 $0 相关数据"},"code":{"codeInfo":"$0 - $1 行","copy":"复制"}};
+var page_config = {
+  code_fold: null
+};
+function updatePageConfig() {
+  var newPageConfig = document.querySelector('meta[name="page-config"]');
+  if (newPageConfig) {
+    page_config = JSON.parse(newPageConfig.content);
+  }
+}
+document.addEventListener('pjax:complete', function() { updatePageConfig(); });
+updatePageConfig();</script><link type="text/css" rel="stylesheet" href="/lib/encrypt/hbe.style.css"><script src="//unpkg.com/mermaid@10.5.0/dist/mermaid.min.js"></script><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lightgallery.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-zoom.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-thumbnail.css"><link type="text/css" rel="stylesheet" href="/lib/fontawesome/css/all.min.css"><script>if (window.localStorage.getItem('theme-mode') === 'light')
+ document.documentElement.setAttribute('theme-mode', 'light')
+if (window.localStorage.getItem('theme-mode') === 'dark')
+ document.documentElement.setAttribute('theme-mode', 'dark')</script><style>@font-face {
+ font-family: BenderLight;
+ src: local('Bender'), url("/font/BenderLight.woff2") format('woff2');
+}
+@font-face {
+ font-family: 'JetBrains Mono';
+ src: local('JetBrains Mono'), url('/font/JetBrainsMono-Regular.woff2') format('woff2');
+}</style><style>:root {
+ --dark-background: url('https://ak.hypergryph.com/assets/index/images/ak/pc/bk.jpg');
+ --light-background: url('/img/bk.jpg');
+ --theme-encrypt-confirm: '确认'
+}</style><script defer src="/js/arknights.js"></script><script defer src="/js/search.js"></script><script defer type="module">import mermaid from '//unpkg.com/mermaid@10.5.0/dist/mermaid.esm.min.mjs';
+window.mermaid = mermaid;
+code.paintMermaid();
+</script><script async src="//unpkg.com/lightgallery@2.7.1/lightgallery.min.js"></script><script async src="//unpkg.com/lightgallery@2.7.1/plugins/zoom/lg-zoom.min.js"></script><script async src="//unpkg.com/lightgallery@2.7.1/plugins/thumbnail/lg-thumbnail.min.js"></script><script async src="/lib/encrypt/hbe.js"></script><script async src="/js/pjax.js"></script><script class="pjax-js">reset= () => {document.querySelector('.lg-container')?.remove()
+lightGallery(document.getElementById('post-bg'), {
+  plugins: [lgZoom,lgThumbnail],
+  selector: '.item-img'})}</script><script>window.addEventListener("load",() => {pjax = new Pjax({
+ cacheBust: false,
+ selectors: ['title','article','#aside-block','.pjax-js','data-pjax','.vercount','meta[name=page-config]'],
+ switches: {'article': Pjax.switches.sideBySide},
+ switchesOptions: {
+   'article': {
+     classNames: {
+       remove: "pjax-out",
+       add: "pjax-in"
+     }
+   }
+ }
+});
+document.addEventListener("pjax:complete", reset);reset()})</script><script class="pjax-js">reset= () => {document.querySelector('.lg-container')?.remove()
+const postBg = document.querySelector('#post-bg');
+if (postBg) lightGallery(postBg, {
+  plugins: [lgZoom,lgThumbnail],
+  selector: '.item-img'})}</script><script>window.addEventListener("load",() => {pjax = new Pjax({
+ cacheBust: false,
+ selectors: ['title','article','#aside-block','.pjax-js','data-pjax','.vercount','meta[name=page-config]'],
+ switches: {'article': Pjax.switches.sideBySide},
+ switchesOptions: {
+   'article': {
+     classNames: {
+       remove: "pjax-out",
+       add: "pjax-in"
+     }
+   }
+ }
+});
+document.addEventListener("pjax:complete", reset);reset()})</script><meta name="generator" content="Hexo 8.1.2"></head><body><div class="loading" style="opacity: 0;"><div class="loadingBar left"></div><div class="loadingBar right"></div></div><main><header class="closed"><div class="navBtn"><i class="navBtnIcon"><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span></i></div><nav><div class="navItem" id="search-header"><span class="navItemTitle"><input autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="数据检索" spellcheck="false" maxlength="50" type="text" id="search-input"></span></div><div class="navItem" id="search-holder"></div><div class="search-popup" tabindex="0"><div id="search-result"></div></div><ol class="navContent"><li class="navItem"><a class="navBlock" href="/"><span class="navItemTitle">Home</span></a></li><li class="navItem" matchdata="categories,tags"><a class="navBlock" href="/archives/"><span class="navItemTitle">Archives</span></a></li></ol></nav></header><article><div id="post-bg"><div id="post-title"><h1>为 一加 7 Pro 烧录 LineageOS 24</h1><div id="post-info"><span>文章发布时间: <div class="control"><time datetime="2026-12-15T06:03:00.000Z" id="date"> 2026-12-15</time></div></span><br><span>最后更新时间: <div class="control"><time datetime="2026-12-16T07:59:26.412Z" id="updated"> 2026-12-16</time></div></span></div></div><hr><div id="post-content"><p>手机是一台国行一加 7 Pro，型号 GM1910，系统停在 ColorOS 12.1 H.40。我想把它刷成 LineageOS 24.0。过程从 11 月 14 日检查环境开始，中间隔着一次降级和解锁，到 11 月 28 日晚上才看到 LineageOS 的桌面。</p>
+<p>命令本身不复杂。真正花时间的是解锁和进入 Recovery 这两个环节，它们都和这台机器的固件、分区布局绑定。下面按实际顺序记一遍。</p>
+<h2 id="解锁卡在-Android-12"><a href="#解锁卡在-Android-12" class="headerlink" title="解锁卡在 Android 12"></a>解锁卡在 Android 12</h2><p>第一次进 bootloader 时，手机还是原厂状态：<code>flash.locked=1</code>、<code>verifiedbootstate=green</code>。开发者选项里的 USB 调试和 OEM 解锁都打开了，系统里也能读到 <code>sys.oem_unlock_allowed=1</code>。电脑发过去的命令却每次都返回：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">FAILED (remote: &#x27;Device cannot be unlocked for technical reason.&#x27;)</span><br></pre></td></tr></table></figure>
+
+<p><code>fastboot oem unlock</code> 和 <code>fastboot flashing unlock</code> 都试过，报错一样。bootloader 菜单里没有“解锁”这一项，音量键只能选 START、RESTART BOOTLOADER、RECOVERY 和 POWER OFF。解锁由电脑发起，bootloader 自己判断；开关看起来开着，也不代表底下的许可已经写进去。</p>
+<p>当时查到的情况是，这代机器在 Android 12 上有这个缺陷，解锁要退回 Android 11。于是走了一趟“降级、解锁、再升回 12”的路线：</p>
+<ol>
+<li>用国行 HydrogenOS 11 的 <code>downgrade</code> 包在系统更新里本地安装，清空数据。</li>
+<li>在 Android 11 上重新打开 USB 调试和 OEM 解锁，重启一次。</li>
+<li>电脑上执行 <code>fastboot oem unlock</code>，解锁通过，手机再清一次数据。</li>
+<li>升级回 ColorOS 12.1 H.40。</li>
+</ol>
+<p>降级包的文件名、包内版本号和系统显示的版本号有一些对不上，判断依据看 <code>post-build</code> 里的 Android 11 和 <code>OnePlus7Pro_CH</code> 就可以。解锁完成后系统属性变成了 <code>ro.boot.flash.locked=0</code>、<code>ro.boot.verifiedbootstate=orange</code>。之后升回 Android 12，解锁状态没有丢。</p>
+<h2 id="H-40-是国行终点，底层也只能停在这里"><a href="#H-40-是国行终点，底层也只能停在这里" class="headerlink" title="H.40 是国行终点，底层也只能停在这里"></a>H.40 是国行终点，底层也只能停在这里</h2><p>动手前查过 ColorOS 12.1 H.40 是不是国行最后一个版本。能对上的证据有三条：官方 CDN 上只挂着这一个 12.1 全量包，包内 <code>ota-id</code> 是 <code>GM1910_11.H.40_4400_202303231745</code>，第三方固件归档的 GM1910 也到 H.40 为止。海外氧OS 有 H.41，那是另一条分支。按当时能查到的信息，H.40 就是终点。</p>
+<p>继续往上是没有用的，因为 LineageOS 不负责底层。刷机包会换 <code>system</code>、<code>boot</code>、<code>dtbo</code> 和 <code>vbmeta</code>，<code>vendor</code> 里的 HAL、闭源 blob，以及 <code>abl</code>、<code>modem</code>、<code>tz</code>、<code>keymaster</code> 等 17 个固件分区都保持原样。Android 11 的 vendor 对 Android 17 的 framework，VNDK、HAL 接口和 SELinux 策略都对不上，官方安装页也要求底层是 Android 12。所以不能停在 Android 11 直接刷 24.0。</p>
+<p>这套底层最后一次更新是 2023 年 3 月。刷完 LineageOS 后，framework、WebView 和内核能继续跟着 Android 安全更新走，vendor 和固件仍然停在原处。内核也没有换版本，仍是 4.14：SM8150 的 BSP 就定在 4.14，Android 11 才引入 GKI，闭源 blob 又依赖这版内核的接口。LineageOS 用的分支是 4.14.357-openela，OpenELA 的维护在 2026 年 3 月也停了，后面只能挑单个 CVE 修。这个问题刷机解决不了。</p>
+<p>安全上能改善的是上层。刷完后系统显示安全补丁 2026-11-01，原来 ColorOS 是 2022-12-05。基带和无线固件还是 2023 年 3 月的那一套，这部分只能接受。</p>
+<h2 id="实刷：Recovery-进不去"><a href="#实刷：Recovery-进不去" class="headerlink" title="实刷：Recovery 进不去"></a>实刷：Recovery 进不去</h2><p>刷之前先复核设备：序列号 <code>2b55****</code>，GM1910，Android 12 &#x2F; SDK 31，H.40，<code>flash.locked=0</code>，<code>verifiedbootstate=orange</code>，当前是 B 槽。三条命令都返回 OKAY：</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">fastboot flash dtbo dtbo.img</span><br><span class="line">fastboot flash vbmeta vbmeta.img</span><br><span class="line">fastboot flash boot boot.img</span><br></pre></td></tr></table></figure>
+
+<p><code>boot</code> 写了 98,304 KB，耗时 3.5 秒，分区大小 <code>0x6000000</code> 和镜像的 100,663,296 字节一致。接下来用 <code>fastboot reboot</code> 想进 Recovery，设备从 USB 消失，约 40 秒后又以 fastboot 状态回来，<code>adb</code> 从头到尾没出现过 recovery。<code>fastboot continue</code> 和 <code>fastboot reboot recovery</code> 也一样；把 A 槽也刷一遍、加 <code>--disable-verity --disable-verification</code>、清 <code>misc</code> 都试过，没有用。</p>
+<p>手机屏幕停在 <code>Press volume key to select</code>。最后是用音量键选到 <code>Recovery mode</code>，按电源键确认，才进了 LineageOS 的 recovery。</p>
+<p>原因是 guacamole 没有独立 recovery 分区，boot 里的镜像既当 recovery 也当正常内核。走哪条路由 <code>misc</code> 里的 BCB 决定：菜单选 Recovery mode 会写 <code>boot-recovery</code>；<code>fastboot reboot</code>、<code>continue</code> 不带这个命令，内核起来后按正常系统路径走，带不动 ColorOS 的 system，最后回落。这个结论后来写进计划时，专门把“必须物理选菜单”标了出来。</p>
+<p>进入 recovery 后，先 Factory reset → Format data，再 Apply update → Apply from ADB。命令里的 <code>$SERIAL</code> 换成 <code>adb devices</code> 显示的序列号：</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">adb <span class="literal">-s</span> <span class="string">&quot;<span class="variable">$SERIAL</span>&quot;</span> sideload lineage<span class="literal">-24</span>.<span class="number">0</span><span class="literal">-20261123-nightly-guacamole-signed</span>.zip</span><br></pre></td></tr></table></figure>
+
+<p>1.2 GB 用了大约 7 分钟，比之前按 10–15 分钟估的快。系统包刷完，Recovery 会让选择是否重启到 recovery 安装 add-on，必须选 Yes，否则直接开机，GApps 之后只能重新 format data。重启后再 sideload GApps：</p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">adb <span class="literal">-s</span> <span class="string">&quot;<span class="variable">$SERIAL</span>&quot;</span> sideload MindTheGapps<span class="literal">-17</span>.<span class="number">0.0</span><span class="literal">-arm64-20261127_104311</span>.zip</span><br></pre></td></tr></table></figure>
+
+<p>会出现 <code>Signature verification failed</code>。MindTheGapps 用的不是 LineageOS 的签名，这里选 Yes，不是包坏了。544 MB 用了约 53 秒，也比预估的 5–10 分钟快很多。Recovery 主菜单下 adb 显示 unauthorized 是正常的，进 sideload 之后才可用。</p>
+<p>最后 Reboot system now。19:12 进桌面，从 18:08 开始下载算起约一小时，其中 12 分钟左右花在 Recovery 的入口上。</p>
+<h2 id="开机之后"><a href="#开机之后" class="headerlink" title="开机之后"></a>开机之后</h2><p>系统信息显示 Android 17、SDK 37、LineageOS <code>24.0-20261123-NIGHTLY-guacamole</code>，安全补丁 2026-11-01，当前槽位变成 <code>_a</code>。槽位原本是 <code>_b</code>，清过 <code>misc</code> 后重置了；两个槽都刷过镜像，所以不影响启动，只是以后 OTA 会往 <code>_b</code> 写。GMS、Play 商店和 Google 服务框架都在，WiFi 也连上了。</p>
+<p>WiFi 图标有感叹号但流量正常，这是连通性校验打的是 <code>connectivitycheck.gstatic.com</code> 和 <code>www.google.com</code>，这两个地址在国内拿不到 204。把校验端点换成了华为的地址：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">adb shell settings put global captive_portal_http_url http://connectivitycheck.platform.hicloud.com/generate_204</span><br><span class="line">adb shell settings put global captive_portal_https_url https://connectivitycheck.platform.hicloud.com/generate_204</span><br><span class="line">adb shell settings put global captive_portal_use_https 1</span><br></pre></td></tr></table></figure>
+
+<p>改完要亮屏再开关一次 WLAN。灭屏时用 <code>svc wifi disable/enable</code> 切网，会停在 <code>INTERFACE_DISABLED</code>，得点亮屏幕才恢复。</p>
+<p>SIM 卡槽当时是空的，<code>gsm.sim.state</code> 为 <code>ABSENT,ABSENT</code>，所以通话、短信和 VoLTE 没验。四个摄像头、屏下指纹、NFC、蓝牙耳机也还没逐项过。能确认的是系统、GApps、WiFi、RIL 扫到 LTE 小区，以及相机应用已安装。</p>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>这次没有出现刷坏或变砖，时间主要花在解锁和进 Recovery 上。</p>
+<ul>
+<li>解锁：Android 12 上 <code>fastboot oem unlock</code> 被 bootloader 拒绝，降级到 Android 11 才通过；解锁状态写入 bootloader，升回 Android 12 不会丢。</li>
+<li>进 Recovery：guacamole 是 recovery-as-boot，<code>fastboot reboot</code>、<code>continue</code> 都不会写 BCB。刷完 <code>boot</code> 后必须在 bootloader 菜单里手动选 <code>Recovery mode</code>。</li>
+</ul>
+<p>刷机命令本身只花了几秒到几分钟，解锁和进 Recovery 各卡了一段时间。下次再刷，我会先确认这两处。</p>
+<h2 id="相关链接"><a href="#相关链接" class="headerlink" title="相关链接"></a>相关链接</h2><ul>
+<li><a target="_blank" rel="noopener" href="https://download.lineageos.org/devices/guacamole">LineageOS 下载页（guacamole）</a></li>
+<li><a target="_blank" rel="noopener" href="https://wiki.lineageos.org/devices/guacamole/install/variant1/">LineageOS 安装指南（variant1）</a></li>
+<li><a target="_blank" rel="noopener" href="https://wiki.lineageos.org/devices/guacamole/fw_update/variant1/">LineageOS 固件更新指南（variant1）</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/MindTheGapps/17.0.0-arm64/releases">MindTheGapps 17.0.0 arm64 发布页</a></li>
+<li><a target="_blank" rel="noopener" href="https://gauss-compotacostauto-cn.allawnfs.com/remove-9cf3a48129347259fb08d7f9a4aee2e7/component-ota/23/03/28/b01e0f8dab434b79b884b1c31b11ccca.zip">ColorOS 12.1 H.40 全量包（官方 CDN）</a></li>
+</ul>
+<div id="paginator"></div></div><div id="post-footer"><div id="pages" style="justify-content: flex-end"><div class="footer-link" style="width: 50%;right:1px;border-left:1px #fe2 solid"><a href="/8e20740d0370/">从 Sphinx 到 llms.txt：TI Processor SDK 文档的工程化与容器化实录 上一篇 →</a></div></div></div></div><div class="bottom-btn"><div><a class="i-top" id="to-top" onClick="scrolls.scrolltop();" title="回到顶部" style="opacity: 0; display: none;">∧ </a><a class="i-index" id="to-index" onClick="tocControl.change()" title="文章目录"><span class="tocBtnIconBar"></span><span class="tocBtnIconBar"></span><span class="tocBtnIconBar"></span></a><a class="i-color" id="color-mode" onClick="colorMode.change()" title="切换主题"></a><a onclick="BgmControl()"><svg id="bgm-control" viewBox="0 0 30 34" fill="#18d1ff" style="width: 24px; transition: transform .3s;margin-top: 4px"><path d="M25.998 23.422V11.29h3.999v12.132h-3.999zM19.497 6.234h4.001v22.243h-4.001V6.234zM12.998.867h4v32.978h-4V.867zm-6.5 5.367h4.001v22.243H6.498V6.234zm-6.5 5.056h4v12.132h-4V11.29z"></path></svg><audio id="bgm" src="/audio/bgm.mp3" autoplay loop crossorigin="anonymous"> </audio></a></div></div></article><aside><div id="about"><a href="/" id="logo"><img src="https://ak.hypergryph.com/assets/index/images/ak/pc/faction/1.png" alt="Beyond Here" style="margin:0;border-radius:0;"></a><h1 id="Dr"><a href="/">Hellagur4225</a></h1><div id="description"><p></p></div></div><div id="aside-block"><div id="toc-div"><h1>目录</h1><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A7%A3%E9%94%81%E5%8D%A1%E5%9C%A8-Android-12"><span class="toc-number">1.</span> <span class="toc-text">解锁卡在 Android 12</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#H-40-%E6%98%AF%E5%9B%BD%E8%A1%8C%E7%BB%88%E7%82%B9%EF%BC%8C%E5%BA%95%E5%B1%82%E4%B9%9F%E5%8F%AA%E8%83%BD%E5%81%9C%E5%9C%A8%E8%BF%99%E9%87%8C"><span class="toc-number">2.</span> <span class="toc-text">H.40 是国行终点，底层也只能停在这里</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E5%88%B7%EF%BC%9ARecovery-%E8%BF%9B%E4%B8%8D%E5%8E%BB"><span class="toc-number">3.</span> <span class="toc-text">实刷：Recovery 进不去</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%BC%80%E6%9C%BA%E4%B9%8B%E5%90%8E"><span class="toc-number">4.</span> <span class="toc-text">开机之后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%80%BB%E7%BB%93"><span class="toc-number">5.</span> <span class="toc-text">总结</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%9B%B8%E5%85%B3%E9%93%BE%E6%8E%A5"><span class="toc-number">6.</span> <span class="toc-text">相关链接</span></a></li></ol></div></div><footer><nobr>构建自 <a target="_blank" rel="noopener" href="http://hexo.io">Hexo</a></nobr><wbr><nobr> 使用主题 <a target="_blank" rel="noopener" href="https://github.com/Yue-plus/hexo-theme-arknights">Arknights</a></nobr><wbr><nobr> 主题作者 <a target="_blank" rel="noopener" href="https://github.com/Yue-plus">Yue_plus</a></nobr></footer></aside></main><canvas id="canvas-dust"></canvas></body></html>
